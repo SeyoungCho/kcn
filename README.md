@@ -27,7 +27,7 @@ The deeper architectural conventions, component-preview pipeline, and per-regist
 - [Turborepo](https://turbo.build/) — task orchestration
 - [mise](https://mise.jdx.dev/) — runtime version manager (Node + pnpm)
 - Node **22+**
-- TypeScript **5.9+**
+- TypeScript **6.0+**
 
 **Documentation site** (`apps/website`)
 
