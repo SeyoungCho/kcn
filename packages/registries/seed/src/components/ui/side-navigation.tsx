@@ -513,8 +513,7 @@ interface SideNavigationParentItem {
 }
 
 export type SideNavigationGroupItem =
-  | SideNavigationLeafItem
-  | SideNavigationParentItem;
+  SideNavigationLeafItem | SideNavigationParentItem;
 
 const subItems = (items: SideNavigationSubItem[]) =>
   items.map((sub, index) => (

@@ -23,10 +23,7 @@ export interface DatePickerRangeValue {
 export type DatePickerSelectionMode = "single" | "range" | "multiple";
 export type DatePickerVisibleRange = "month" | "twoMonths";
 export type DatePickerValue =
-  | DatePickerDate
-  | DatePickerRangeValue
-  | readonly DatePickerDate[]
-  | undefined;
+  DatePickerDate | DatePickerRangeValue | readonly DatePickerDate[] | undefined;
 export type DatePickerWeekday = 0 | 1 | 2 | 3 | 4 | 5 | 6;
 
 export interface DatePickerConstraintContext {
@@ -109,9 +106,7 @@ export interface DatePickerMultipleProps
 }
 
 export type UseDatePickerProps = (
-  | DatePickerSingleProps
-  | DatePickerRangeProps
-  | DatePickerMultipleProps
+  DatePickerSingleProps | DatePickerRangeProps | DatePickerMultipleProps
 ) & {
   visibleRange?: DatePickerVisibleRange;
 };

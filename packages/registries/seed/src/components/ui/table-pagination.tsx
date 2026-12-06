@@ -32,11 +32,7 @@ export interface TablePaginationValue {
 }
 
 export type TablePaginationChangeReason =
-  | "previous"
-  | "next"
-  | "page-range"
-  | "page-size"
-  | "constraint";
+  "previous" | "next" | "page-range" | "page-size" | "constraint";
 
 export interface TablePaginationChangeDetails {
   /** 바뀐 까닭 — 'constraint' 는 쪽이 범위를 벗어나 고쳐진 것 */
@@ -85,8 +81,7 @@ export interface UseTablePaginationUnknownProps extends UseTablePaginationBasePr
 }
 
 export type UseTablePaginationProps =
-  | UseTablePaginationKnownProps
-  | UseTablePaginationUnknownProps;
+  UseTablePaginationKnownProps | UseTablePaginationUnknownProps;
 
 function assertSafeInteger(value: number, name: string) {
   if (!Number.isSafeInteger(value))

@@ -413,9 +413,7 @@ type RootElementProps = Omit<
 >;
 
 type DatePickerSharedProps = (
-  | DatePickerSingleProps
-  | DatePickerRangeProps
-  | DatePickerMultipleProps
+  DatePickerSingleProps | DatePickerRangeProps | DatePickerMultipleProps
 ) &
   RootElementProps & {
     /** 달 옮기기 · 초점 두기를 밖에서 부를 때 */
