@@ -1,4 +1,5 @@
 {
+  "json.schemaDownload.enable": true,
   "tailwindCSS.experimental.configFile": {
     "apps/website/src/app/global.css": "apps/website/src/**",
     "packages/registries/seed/src/styles/global.css": "packages/registries/seed/**",
